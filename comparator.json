@@ -1,0 +1,7 @@
+{
+  "challenge_module": "Palomar.Challenge",
+  "solution_module": "EMC",
+  "theorem_names": ["EMC.erdos_matching"],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

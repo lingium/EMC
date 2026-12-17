@@ -1,0 +1,31 @@
+name = "emc"
+version = "1.0.0"
+defaultTargets = ["EMC"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "SharpTailMatching"
+srcDir = "Vendor"
+
+[[lean_lib]]
+name = "Common"
+
+[[lean_lib]]
+name = "FixK"
+
+[[lean_lib]]
+name = "LargeKT"
+
+[[lean_lib]]
+name = "FixT"
+
+[[lean_lib]]
+name = "Palomar"
+roots = ["Palomar.Challenge", "Palomar.Audit"]
+
+[[lean_lib]]
+name = "EMC"

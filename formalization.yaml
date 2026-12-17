@@ -1,0 +1,36 @@
+version: "v0.4"
+project:
+  name: "The Erdős matching conjecture for large k + t"
+  description: >-
+    For k, t ≥ 2 and n ≥ kt, we prove the Erdős matching bound for k-uniform
+    families with matching number below t whenever k + t is sufficiently large.
+  authors: ["Zhi Ling"]
+  responsible_maintainers: ["Zhi Ling"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05D05"]
+
+sources:
+  - title: "On the Erdős matching conjecture and its rainbow version"
+    authors: ["Zhi Ling"]
+    location: "16 December 2026 manuscript, Corollary 1.5"
+    relationship: formalizes
+
+related_formalizations:
+  - id: "https://github.com/xliu2022/sharp-tail-matching-lean/tree/c9903fa4df457a1075ef2fc8f6b98afeb4734308"
+    relationship: adapts
+    note: "The fixed-rank proof uses modules by Heng Li and Xizhi Liu ported to Lean 4.36.0."
+
+status:
+  scope: "The upper bound on ordinary matchings conjectured by Erdős."
+  axioms: [propext, Classical.choice, Quot.sound]
+
+automation:
+  methods:
+    - method: agent
+      tool_setup: "Zhi Ling directed OpenAI Codex in developing and checking the Lean proofs."
+
+review:
+  status: self-assessed
