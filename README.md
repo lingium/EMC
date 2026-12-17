@@ -1,5 +1,7 @@
 # The Erdős matching conjecture for large k + t
 
+Formalization of Zhi Ling's proof of the Erdős matching conjecture (EMC). See [*On the Erdős matching conjecture and its rainbow version*](https://arxiv.org/abs/2612.27190).
+
 [`EMC.erdos_matching`](EMC.lean) proves that there is an absolute $K$ such that for $k,t\ge 2$, $k+t\ge K$ and $n\ge kt$, every family $\mathcal F\subseteq\binom{[n]}{k}$ containing no $t$ pairwise disjoint sets satisfies
 
 ```math
