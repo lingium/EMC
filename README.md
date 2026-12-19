@@ -20,4 +20,6 @@ lake env lean Palomar/Audit.lean
 
 [Palomar](comparator.json) compares the isolated [Challenge](Palomar/Challenge.lean) with [EMC.lean](EMC.lean). Only the Challenge contains a deliberate placeholder. On Linux with Bubblewrap, run `lake comparator`.
 
+This proof has been registered on Palomar. See https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000025.
+
 [Sources, scope and authorship](formalization.yaml) · [Third-party credits](Vendor/README.md) · [Apache-2.0](LICENSE)
